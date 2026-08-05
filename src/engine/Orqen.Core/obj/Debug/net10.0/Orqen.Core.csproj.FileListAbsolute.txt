@@ -1,0 +1,15 @@
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\bin\Debug\net10.0\Orqen.Core.deps.json
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\bin\Debug\net10.0\Orqen.Core.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\bin\Debug\net10.0\Orqen.Core.pdb
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.AssemblyInfoInputs.cache
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.AssemblyInfo.cs
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.csproj.CoreCompileInputs.cache
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\refint\Orqen.Core.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.pdb
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\ref\Orqen.Core.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\bin\Debug\net10.0\Orqen.Abstractions.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\bin\Debug\net10.0\Orqen.Abstractions.pdb
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.csproj.AssemblyReference.cache
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Core\obj\Debug\net10.0\Orqen.Core.csproj.Up2Date

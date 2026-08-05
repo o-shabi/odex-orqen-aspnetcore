@@ -1,0 +1,11 @@
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\bin\Debug\net10.0\Orqen.Abstractions.deps.json
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\bin\Debug\net10.0\Orqen.Abstractions.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\bin\Debug\net10.0\Orqen.Abstractions.pdb
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.AssemblyInfoInputs.cache
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.AssemblyInfo.cs
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\refint\Orqen.Abstractions.dll
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\Orqen.Abstractions.pdb
+C:\Users\ah.khoshabi\source\repos\odex-orqen-aspnetcore\Orqen.Abstractions\obj\Debug\net10.0\ref\Orqen.Abstractions.dll

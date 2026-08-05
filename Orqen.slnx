@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/engine/">
+    <Project Path="src/engine/Orqen.Abstractions/Orqen.Abstractions.csproj" />
+    <Project Path="src/engine/Orqen.Core/Orqen.Core.csproj" />
+    <Project Path="src/engine/Orqen.DependencyInjection/Orqen.DependencyInjection.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
